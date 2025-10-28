@@ -1,0 +1,5 @@
+{
+  "name": "Pilsen Region Half Marathon Chatbot",
+  "description": "An AI-powered chatbot to answer questions about the Pilsen Region Half Marathon 2026 event. Users can ask about race rules, registration, schedules, and more, based on the official event documents.",
+  "requestFramePermissions": []
+}

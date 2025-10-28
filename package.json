@@ -1,0 +1,14 @@
+{
+  "name": "pulmaraton-chatbot",
+  "version": "1.0.0",
+  "description": "AI chatbot for the Pilsen Region Half Marathon",
+  "private": true,
+  "scripts": {
+    "dev": "echo 'Run index.html in a local server' && exit 1",
+    "build": "echo 'No build step required for this project' && exit 0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "typescript": "^5.4.5"
+  }
+}
